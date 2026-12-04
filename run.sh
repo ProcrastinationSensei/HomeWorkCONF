@@ -3,8 +3,8 @@
 
 cd "$(dirname "$0")" || exit 1
 
-EXAMPLES_DIR="examples"
-PYTHON_SCRIPT="../src/config_language.py"
+EXAMPLES_DIR="tests/examples"
+PYTHON_SCRIPT="src/config_language.py"
 
 
 if [ ! -d "$EXAMPLES_DIR" ]; then
