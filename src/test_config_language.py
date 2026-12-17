@@ -11,9 +11,9 @@ class ConfigLanguageTests(unittest.TestCase):
         self.assertEqual(parse_config("'Hello, world!'"), "Hello, world!")
 
     def test_string_escapes(self):
-    source = r"'Line 1\nLine 2\'s'"
-    expected = "Line 1\nLine 2's"
-    self.assertEqual(parse_config(source), expected)
+        source = r"'Line 1\nLine 2\'s'"
+        expected = "Line 1\nLine 2's"
+        self.assertEqual(parse_config(source), expected)
 
 
     def test_extra_top_level_value(self):
