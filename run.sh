@@ -3,7 +3,7 @@
 
 cd "$(dirname "$0")" || exit 1
 
-EXAMPLES_DIR="tests/examples"
+EXAMPLES_DIR="tests"
 PYTHON_SCRIPT="src/config_language.py"
 
 
